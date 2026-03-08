@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Assignment 5</title>
+    <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1" />
+    <script type="text/javascript" src="ass5.js"></script>
+  </head>
+  <body onload="webGLStart();">
+    <canvas
+      id="ass5"
+      style="border: none"
+      width="500"
+      height="500"
+    ></canvas>
+    <div style="margin-top: 10px;">
+      <div> Shading Mode : </div>
+      <button id="btnPhong"cursor: pointer;>Phong</button>
+      <button id="btnPhongReflection" style=" cursor: pointer;">Phong + Reflection</button>
+      <button id="btnPhongShadow" style=" cursor: pointer;">Phong + Shadow</button>
+      <button id="btnPhongReflectionShadow" style=" cursor: pointer;">Phong + Reflection + Shadow</button>
+    </div>
+    <div style="margin-top: 15px;">
+      <label for="lightSlider" style="font-size: 14px; margin-right: 10px;">Move Light:</label>
+      <input type="range" id="lightSlider" min="-5" max="5" step="0.1" value="3" style="width: 300px;">
+    </div>
+  </body>
+</html>

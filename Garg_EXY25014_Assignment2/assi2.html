@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>ASSIGNMENT 2  </title>
+    <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1" />
+    <script type="text/javascript" src="glMatrix-0.9.5.min.js"></script>
+    <script type="text/javascript" src="assi2.js"></script>
+    <style>
+      #label{
+        position: relative;
+        width: 1500px;
+        height: 150px;
+      }
+      .n1{
+        position: absolute;
+        font-weight: bold;
+        left: 200px;
+      }
+      .n2{
+        position: absolute;
+        font-weight: bold;
+        left: 700px;
+      }
+      .n3{
+       position: absolute;
+       font-weight: bold;
+        left: 1200px;
+      }
+    </style>
+  </head>
+
+  <body onload="webGLStart();">
+    <canvas
+      id="up"
+      style="border: none"
+      width="1500"
+      height="500"
+    ></canvas>
+    <div class="lable">
+    <span class="n1"> 
+      Per - Face Shading  
+    </span>
+     <span class="n2"> 
+     Gouraud Shading (Per - Vertex)
+    </span>
+     <span class="n3"> 
+      Phong Shading (Per - Fragment)  
+    </span>
+     </div>
+     <div style="margin-top: 25px;">
+      <label for="lightslider">Control Light Position:</label>
+      <input type="range" id="lightslider" min="-20" max="60" value="0" step="1">
+    </div>
+    <div style="margin-top: 20px;">
+      <label for="zoomslider">Control Camera Zoom:</label>
+      <input type="range" id="zoomslider" min="-2" max="120" value="0" step="1">
+    </div>
+  </body>
+</html>

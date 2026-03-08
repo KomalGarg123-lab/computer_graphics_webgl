@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Assignment 4</title>
+    <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1" />
+    <script type="text/javascript" src="glMatrix-0.9.5.min.js"></script>
+    <script type="text/javascript" src="retry.js"></script>
+  </head>
+
+  <body onload="webGLStart();">
+    <canvas
+      id="retry"
+      style="border: none"
+      width="600"
+      height="600"
+    ></canvas>
+    <div>
+    <label for="lSlider">Control Light Position : </label>
+    <input type="range" id="lSlider" min="-7.0" max="7.0" step="1.0" value="0.0" style="width: 200px; accent-color: #306de8;">
+    </div>
+    <div>
+    <label>
+      Animate Scene 
+      <input type="checkbox" id="animate" style="accent-color: #306de8;">
+    </label>
+    </div>
+  </body>
+</html>

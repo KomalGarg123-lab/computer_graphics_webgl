@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>WebGL 2D Animation</title>
+    <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1" />
+    <script type="text/javascript" src="glMatrix-0.9.5.min.js"></script>
+    <script type="text/javascript" src="ass.js"></script>
+    <style>
+      .butt{
+        border-color: rgb(163, 164, 166);
+        margin: 2px;
+        padding: 3px;
+        outline: 0.1px solid rgb(251, 245, 245);
+        border-radius: 5px;
+      }
+      #text{
+        margin: 3px;
+        padding: 5px;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        font-size: medium;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+
+  <body onload="webGLStart();">
+    <canvas
+      id="ass"
+      style="border: none;box-shadow: 7px 7px 6px  rgb(147, 148, 146);"
+      width="600"
+      height="600"
+    ></canvas>
+    <div id="text"> Change Draw Mode : </div>
+    <button id="butt1" class="butt"> Point View </button>
+    <button id="butt2" class="butt"> WireFrame View </button>
+    <button id="butt3" class="butt"> Solid View </button>
+  </body>
+</html>
